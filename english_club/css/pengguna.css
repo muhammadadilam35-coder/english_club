@@ -1,0 +1,342 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+
+    background: #f3f6fb;
+
+    color: #222;
+}
+
+
+/* PAGE */
+
+.page {
+    width: 100%;
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding: 35px 25px 50px;
+}
+
+
+/* TOPBAR */
+
+.topbar {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.small-title {
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    color: #3158a8;
+}
+
+.topbar h1 {
+    font-size: 30px;
+
+    margin-top: 5px;
+
+    color: #1d3f88;
+}
+
+
+/* LOGOUT */
+
+.logout {
+    text-decoration: none;
+
+    padding: 10px 20px;
+
+    border-radius: 8px;
+
+    background: white;
+
+    color: #d64545;
+
+    font-weight: bold;
+
+    border: 1px solid #eee;
+
+    transition: 0.2s;
+}
+
+.logout:hover {
+    background: #d64545;
+
+    color: white;
+}
+
+
+/* PROFILE CARD */
+
+.profile-card {
+    background: white;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* PROFILE HEADER */
+
+.profile-header {
+    background: linear-gradient(135deg, #23489b, #3f6dcc);
+
+    padding: 35px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    color: white;
+}
+
+
+/* AVATAR */
+
+.avatar {
+    width: 90px;
+    height: 90px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    color: #23489b;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 38px;
+
+    font-weight: bold;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+/* NAME */
+
+.profile-name h2 {
+    font-size: 27px;
+
+    margin-bottom: 6px;
+}
+
+.profile-name p {
+    font-size: 15px;
+
+    opacity: 0.85;
+}
+
+
+/* DATA SECTION */
+
+.data-section {
+    padding: 30px 35px;
+}
+
+.data-section h3 {
+    color: #23489b;
+
+    font-size: 20px;
+
+    margin-bottom: 20px;
+}
+
+
+/* GRID */
+
+.data-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+}
+
+
+/* DATA ITEM */
+
+.data-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px;
+
+    border: 1px solid #e8ecf3;
+
+    border-radius: 12px;
+
+    background: #fafbfe;
+
+    transition: 0.2s;
+}
+
+.data-item:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+/* ICON */
+
+.data-icon {
+    width: 45px;
+    height: 45px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 10px;
+
+    background: #e9efff;
+
+    font-size: 20px;
+}
+
+
+/* LABEL */
+
+.data-item span {
+    display: block;
+
+    color: #888;
+
+    font-size: 12px;
+
+    margin-bottom: 5px;
+}
+
+
+/* VALUE */
+
+.data-item strong {
+    display: block;
+
+    color: #333;
+
+    font-size: 15px;
+}
+
+
+/* ACTION */
+
+.action {
+    padding: 0 35px 35px;
+}
+
+.edit-btn {
+    display: inline-block;
+
+    padding: 13px 22px;
+
+    background: #23489b;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 9px;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.edit-btn:hover {
+    background: #1b397c;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(35, 72, 155, 0.25);
+}
+
+
+/* DATA TIDAK DITEMUKAN */
+
+.not-found {
+    background: white;
+
+    padding: 40px;
+
+    text-align: center;
+
+    border-radius: 15px;
+}
+
+.not-found h2 {
+    color: #23489b;
+
+    margin-bottom: 10px;
+}
+
+.not-found p {
+    color: #777;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .page {
+        padding: 25px 15px;
+    }
+
+    .topbar h1 {
+        font-size: 24px;
+    }
+
+    .profile-header {
+        padding: 25px;
+
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .data-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .data-section {
+        padding: 25px 20px;
+    }
+
+    .action {
+        padding: 0 20px 25px;
+    }
+
+}

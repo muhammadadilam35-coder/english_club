@@ -1,0 +1,278 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+
+/* CONTAINER */
+
+.login-container {
+    width: 900px;
+    max-width: 90%;
+    min-height: 520px;
+
+    display: flex;
+
+    background: white;
+
+    border-radius: 20px;
+    overflow: hidden;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+
+/* BAGIAN KIRI */
+
+.login-left {
+    width: 50%;
+
+    background: linear-gradient(135deg, #23489b, #3f6dcc);
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 40px;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 45px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.login-left h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.login-left p {
+    font-size: 15px;
+    line-height: 1.6;
+
+    opacity: 0.9;
+}
+
+
+/* BAGIAN KANAN */
+
+.login-right {
+    width: 50%;
+
+    padding: 55px 50px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-right h2 {
+    font-size: 28px;
+
+    color: #23489b;
+
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #777;
+
+    font-size: 14px;
+
+    margin-bottom: 30px;
+}
+
+
+/* INPUT */
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group > label {
+    display: block;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    color: #444;
+
+    margin-bottom: 8px;
+}
+
+.input-box {
+    position: relative;
+}
+
+.input-box input {
+    width: 100%;
+
+    padding: 14px 45px 14px 15px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    border-color: #2a5298;
+
+    box-shadow: 0 0 0 3px rgba(42, 82, 152, 0.1);
+}
+
+.input-box span {
+    position: absolute;
+
+    right: 15px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    font-size: 18px;
+}
+
+
+/* PASSWORD */
+
+.show-password {
+    display: flex !important;
+
+    align-items: center;
+
+    gap: 7px;
+
+    margin-top: 8px;
+
+    font-size: 13px !important;
+
+    color: #666 !important;
+
+    font-weight: normal !important;
+
+    cursor: pointer;
+}
+
+.show-password input {
+    cursor: pointer;
+}
+
+
+/* BUTTON */
+
+.login-btn {
+    width: 100%;
+
+    padding: 14px;
+
+    margin-top: 10px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #23489b, #3f6dcc);
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 18px rgba(35, 72, 155, 0.3);
+}
+
+
+/* KEMBALI */
+
+.back {
+    text-align: center;
+
+    margin-top: 20px;
+}
+
+.back a {
+    color: #23489b;
+
+    text-decoration: none;
+
+    font-size: 14px;
+}
+
+.back a:hover {
+    text-decoration: underline;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .login-container {
+        flex-direction: column;
+    }
+
+    .login-left,
+    .login-right {
+        width: 100%;
+    }
+
+    .login-left {
+        min-height: 250px;
+
+        padding: 30px;
+    }
+
+    .login-left h1 {
+        font-size: 26px;
+    }
+
+    .login-right {
+        padding: 35px 30px;
+    }
+
+}
